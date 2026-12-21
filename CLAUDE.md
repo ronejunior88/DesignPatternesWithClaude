@@ -6,3 +6,4 @@
 4. Para cada Design Pattern solicitado, o planejamento e a criação devem ocorrer em uma nova pasta com o nome do padrão.
 5. Não realizar commits.
 6. Não alterar nenhum arquivo sem revisão e autorização explícita.
+7. O banco de dados em todos os Designs será Mondgo DB.
