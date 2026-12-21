@@ -1,0 +1,6 @@
+@DesignsWithClaude.Api_HostAddress = http://localhost:5177
+
+GET {{DesignsWithClaude.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

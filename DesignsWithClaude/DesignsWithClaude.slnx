@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DesignsWithClaude.Api/DesignsWithClaude.Api.csproj" />
+  <Project Path="DesignsWithClaude.Application/DesignsWithClaude.Application.csproj" />
+  <Project Path="DesignsWithClaude.Domain/DesignsWithClaude.Domain.csproj" />
+  <Project Path="DesignsWithClaude.Infrastructure/DesignsWithClaude.Infrastructure.csproj" />
+</Solution>
