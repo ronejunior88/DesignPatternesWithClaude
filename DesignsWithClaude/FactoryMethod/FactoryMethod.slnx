@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FactoryMethod.Api/FactoryMethod.Api.csproj" />
+  <Project Path="FactoryMethod.Application/FactoryMethod.Application.csproj" />
+  <Project Path="FactoryMethod.Domain/FactoryMethod.Domain.csproj" />
+  <Project Path="FactoryMethod.Infrastructure/FactoryMethod.Infrastructure.csproj" />
+  <Project Path="FactoryMethod.Tests/FactoryMethod.Tests.csproj" />
+</Solution>

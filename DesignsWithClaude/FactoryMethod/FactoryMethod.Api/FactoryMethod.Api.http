@@ -1,0 +1,39 @@
+@HealthHostAddress = http://127.0.0.1:5291
+@FactoryMethod.Api_HostAddress = http://127.0.0.1:5292
+
+GET {{HealthHostAddress}}/health
+Accept: application/json
+
+### Swagger
+GET {{FactoryMethod.Api_HostAddress}}/swagger/index.html
+Accept: text/html
+
+### Rooms
+POST {{FactoryMethod.Api_HostAddress}}/rooms
+Content-Type: application/json
+
+{
+  "number": "101"
+}
+
+### Products
+POST {{FactoryMethod.Api_HostAddress}}/products
+Content-Type: application/json
+
+{
+  "name": "Water",
+  "category": "Frigobar",
+  "unitPrice": 8.00
+}
+
+### Stays
+POST {{FactoryMethod.Api_HostAddress}}/stays
+Content-Type: application/json
+
+{
+  "roomId": "00000000-0000-0000-0000-000000000000",
+  "guestName": "Guest",
+  "checkInDate": "2026-01-10"
+}
+
+###
