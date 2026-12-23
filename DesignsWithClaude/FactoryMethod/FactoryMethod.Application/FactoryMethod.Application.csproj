@@ -1,8 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\DesignsWithClaude.Domain\DesignsWithClaude.Domain.csproj" />
-    <ProjectReference Include="..\DesignsWithClaude.Application\DesignsWithClaude.Application.csproj" />
+    <ProjectReference Include="..\FactoryMethod.Domain\FactoryMethod.Domain.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
